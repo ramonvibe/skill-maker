@@ -4,6 +4,7 @@
 </picture>
 
 <p align="center">
+  <img alt="Licença MIT" src="https://img.shields.io/badge/licença-MIT-2da44e">
   <img alt="Claude Code" src="https://img.shields.io/badge/Claude_Code-D97757?logo=claude&logoColor=white">
   <img alt="Agent Skills" src="https://img.shields.io/badge/Agent_Skills-SKILL.md-1f2328">
   <img alt="Python" src="https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white">
@@ -90,4 +91,4 @@ sincronizar.sh          copia a versão de trabalho para este repositório
 
 - Feita para o Claude Code e os modelos atuais do Claude. O formato é portátil (Agent Skills), mas outros agentes não foram testados.
 - As ideias dos seis criadores estudados foram reescritas; nenhum código ou texto deles foi copiado. As fontes estão em `_lab/skill-maker/fontes.md`.
-- Ainda não foi escolhida uma licença. Não presuma direitos de redistribuição até a inclusão de uma.
+- Licença [MIT](LICENSE): use, modifique e redistribua à vontade, mantendo o aviso de copyright.
