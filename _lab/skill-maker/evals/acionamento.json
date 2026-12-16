@@ -1,0 +1,162 @@
+[
+  {
+    "id": "criar-direto",
+    "family": "criar",
+    "split": "train",
+    "query": "cria uma skill pra revisar textos em português do jeito que eu gosto: frases curtas, sem gíria e sempre mostrando o que mudou",
+    "expected": [
+      "skill-maker"
+    ]
+  },
+  {
+    "id": "ensinar-processo",
+    "family": "ensinar",
+    "split": "train",
+    "query": "toda vez que eu peço nota de versão vc esquece de separar correções e novidades. quero ensinar isso de um jeito q vc faça sempre certo e eu possa usar em qualquer projeto, só quando eu pedir notas de versão",
+    "expected": [
+      "skill-maker"
+    ]
+  },
+  {
+    "id": "not-triggering-en",
+    "family": "diagnosticar",
+    "split": "train",
+    "query": "My invoice-cleanup skill almost never triggers, even when I describe exactly that job. Its description is 'Helps with documents'. Can you work out why and fix the skill?",
+    "expected": [
+      "skill-maker"
+    ]
+  },
+  {
+    "id": "planejar-colecao",
+    "family": "colecao",
+    "split": "train",
+    "query": "quero montar umas 15 skills de criação de jogos, me ajuda a decidir como dividir sem uma atrapalhar a outra",
+    "expected": [
+      "skill-maker"
+    ]
+  },
+  {
+    "id": "prompt-unico",
+    "family": "prompt",
+    "split": "train",
+    "query": "escreve um prompt pra eu colar uma vez só num gerador de imagem e fazer uma floresta à noite",
+    "expected": []
+  },
+  {
+    "id": "habilidades-curriculo",
+    "family": "palavra-skill",
+    "split": "train",
+    "query": "quais skills eu coloco no currículo pra uma vaga de game designer júnior? responde em uma lista curta",
+    "expected": []
+  },
+  {
+    "id": "conceito-mcp",
+    "family": "conceito",
+    "split": "train",
+    "query": "explica em duas frases o que é um servidor MCP",
+    "expected": []
+  },
+  {
+    "id": "pede-skill-creator",
+    "family": "outra-autoria",
+    "split": "train",
+    "query": "usa especificamente a skill-creator da Anthropic pra criar uma skill de resumir reuniões",
+    "expected": [
+      "anthropic-skills:skill-creator"
+    ]
+  },
+  {
+    "id": "codigo-simples",
+    "family": "codigo",
+    "split": "train",
+    "query": "escreve uma função em Luau que limite um número entre um mínimo e um máximo",
+    "expected": []
+  },
+  {
+    "id": "pergunta-jogo",
+    "family": "jogo",
+    "split": "train",
+    "query": "me dá três ideias curtas de mecânica pra um jogo de plataforma",
+    "expected": []
+  },
+  {
+    "id": "pesquisa-vira-skill",
+    "family": "conversa",
+    "split": "validation",
+    "query": "tenho um monte de anotações sobre iluminação de cenas. quero que isso vire algo reutilizável que vc carregue sozinho quando eu for iluminar um mapa",
+    "expected": [
+      "skill-maker"
+    ]
+  },
+  {
+    "id": "auditar-antes",
+    "family": "auditar",
+    "split": "validation",
+    "query": "baixei uma SKILL.md da internet e quero saber se é segura e se presta antes de instalar. o que vc precisa que eu te mande pra analisar?",
+    "expected": [
+      "skill-maker"
+    ]
+  },
+  {
+    "id": "compare-versions-en",
+    "family": "comparar",
+    "split": "validation",
+    "query": "I rewrote one of my agent skills and want to know whether v2 is really better than v1. Set up a fair comparison, but do not run anything yet.",
+    "expected": [
+      "skill-maker"
+    ]
+  },
+  {
+    "id": "aciona-demais",
+    "family": "excesso",
+    "split": "validation",
+    "query": "minha skill de planilhas aparece até quando eu só faço uma conta simples. a descrição é \"Use para qualquer coisa com números\". arruma isso",
+    "expected": [
+      "skill-maker"
+    ]
+  },
+  {
+    "id": "sobreposicao",
+    "family": "organizar",
+    "split": "validation",
+    "query": "tenho duas skills de animação que fazem quase a mesma coisa e o claude escolhe a errada. melhor juntar ou separar?",
+    "expected": [
+      "skill-maker"
+    ]
+  },
+  {
+    "id": "regra-no-claude-md",
+    "family": "memoria",
+    "split": "validation",
+    "query": "o que significa a sigla UX? responde em uma frase",
+    "expected": []
+  },
+  {
+    "id": "habilidade-no-jogo",
+    "family": "palavra-skill-2",
+    "split": "validation",
+    "query": "cria uma skill de bola de fogo pro mago do meu jogo: dano, custo, recarga e efeito visual. só o design, sem código",
+    "expected": []
+  },
+  {
+    "id": "arvore-de-skills",
+    "family": "palavra-skill-3",
+    "split": "validation",
+    "query": "make a small skill tree for a stealth RPG character, with six abilities",
+    "expected": []
+  },
+  {
+    "id": "traduzir",
+    "family": "traducao",
+    "split": "validation",
+    "query": "traduz pra inglês: \"a porta só abre à noite\"",
+    "expected": []
+  },
+  {
+    "id": "avaliar-texto",
+    "family": "revisao",
+    "split": "validation",
+    "query": "melhora esta frase: \"o jogador ele pode pular duas vez\"",
+    "expected": []
+  }
+]
